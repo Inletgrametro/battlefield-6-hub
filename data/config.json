@@ -1,0 +1,17 @@
+{
+  "build": "3f9f-4aff3e",
+  "stack": [
+    "java",
+    "php",
+    "python",
+    "typescript"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 829,
+  "rev": "entp-339a"
+}
+# w6eswn
