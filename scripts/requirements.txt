@@ -1,0 +1,3 @@
+# runtime pins for battlefield-6-hub (3f9f-4aff3e)
+# 6bhs-2995
+# cjwpmm
