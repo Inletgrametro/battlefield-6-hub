@@ -1,0 +1,12 @@
+{
+  "autoload": {
+    "psr-4": {
+      "Battlefield6Hub": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "rev": "vuy9-d9e1"
+}
+# 9vysc5
